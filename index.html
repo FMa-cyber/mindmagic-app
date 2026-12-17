@@ -49,4 +49,30 @@ $('#saveReflection').onclick=()=>{state.reflection=$('#reflection').value;save()
 $('#exportData').onclick=()=>{let blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='mindmagic-progress.json';a.click();URL.revokeObjectURL(a.href)};$('#resetData').onclick=()=>{if(confirm('Reset all MindMagic progress saved on this device?')){localStorage.removeItem('mindmagic-v1');location.reload()}};
 let audioCtx=null,osc=null,gain=null,sound=false;$('#soundBtn').onclick=()=>{try{if(!sound){audioCtx=new(window.AudioContext||window.webkitAudioContext)();osc=audioCtx.createOscillator();gain=audioCtx.createGain();osc.type='sine';osc.frequency.value=220;gain.gain.value=.018;osc.connect(gain);gain.connect(audioCtx.destination);osc.start();sound=true;$('#soundBtn').textContent='♫ Sound: On'}else{osc.stop();audioCtx.close();sound=false;$('#soundBtn').textContent='♫ Sound: Off'}}catch{toast('Sound is not available in this browser.')}};
 renderStats();renderQuests();renderBadges();if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
-</script></body></html>
+</script>
+<style>
+/* Fioraa's magical welcome */
+#wizardWelcome{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px;background:radial-gradient(circle at 50% 35%,#43246ddd,#09071af7 75%);overflow:hidden;animation:welcomeFade .7s ease both}
+#wizardWelcome.dismiss{animation:welcomeOut .65s ease forwards;pointer-events:none}
+.welcome-magic{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle,#f9d9ff 1px,transparent 2px);background-size:75px 80px;opacity:.35;animation:starDrift 9s linear infinite}
+.welcome-panel{position:relative;max-width:900px;width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,.9fr);align-items:center;gap:20px;text-align:center;border:1px solid #e7baff55;border-radius:28px;padding:24px;background:linear-gradient(135deg,#26154cdd,#111638e8);box-shadow:0 0 60px #a45cff55;animation:panelRise 1s cubic-bezier(.2,.8,.2,1) both}
+.welcome-wizard{width:100%;max-height:65vh;object-fit:cover;object-position:center 25%;border-radius:20px;filter:drop-shadow(0 0 25px #d7a1ff88);animation:wizardFloat 3.8s ease-in-out infinite}
+.welcome-copy h1{font:700 clamp(25px,5vw,46px) Cinzel,serif;color:#ffe5a8;text-shadow:0 0 22px #f2a6ff88;margin:0 0 14px}
+.welcome-copy p{font:500 clamp(16px,2.6vw,23px) 'DM Sans',sans-serif;color:#f4eaff;line-height:1.5}
+.welcome-spark{position:absolute;font-size:25px;color:#ffe6a6;text-shadow:0 0 20px #ffb7ff;animation:sparkFly 2.2s ease-in-out infinite}
+.welcome-spark.one{top:12%;left:15%}.welcome-spark.two{top:22%;right:12%;animation-delay:.5s}.welcome-spark.three{bottom:15%;left:22%;animation-delay:1s}
+#wizardEnter{margin-top:14px;border:1px solid #f3d7ff;background:linear-gradient(100deg,#a65aff,#5869d9);color:white;border-radius:999px;padding:13px 24px;font-weight:700;cursor:pointer;box-shadow:0 0 25px #a65aff66}
+@keyframes welcomeFade{from{opacity:0}to{opacity:1}}@keyframes welcomeOut{to{opacity:0;visibility:hidden}}@keyframes panelRise{from{transform:translateY(25px) scale(.96);opacity:0}to{transform:translateY(0) scale(1);opacity:1}}@keyframes wizardFloat{50%{transform:translateY(-9px)}}@keyframes starDrift{to{background-position:75px 160px}}@keyframes sparkFly{50%{transform:translateY(-20px) scale(1.3);opacity:.55}}
+@media(max-width:600px){.welcome-panel{grid-template-columns:1fr;padding:16px;gap:8px}.welcome-wizard{max-height:40vh;object-position:center 20%}.welcome-copy h1{font-size:28px}}
+@media(prefers-reduced-motion:reduce){#wizardWelcome,.welcome-panel,.welcome-wizard,.welcome-spark{animation:none!important}}
+</style>
+<div id="wizardWelcome" role="dialog" aria-modal="true" aria-label="Magical welcome">
+ <div class="welcome-magic"></div><span class="welcome-spark one">✦</span><span class="welcome-spark two">✧</span><span class="welcome-spark three">✦</span>
+ <div class="welcome-panel"><img class="welcome-wizard" src="./wizard-intro.png" alt="A friendly girl wizard casting a sparkling spell under the moon"/>
+ <div class="welcome-copy"><div class="eyebrow">✧ A little magic just for you ✧</div><h1>Fioraa, you're a special one!</h1><p>May your magic shine, your dreams grow, and your heart always remember how wonderful you are. ✨</p><button id="wizardEnter">Enter my magical world ✨</button></div></div>
+</div>
+<script>
+(()=>{const welcome=document.getElementById('wizardWelcome');const enter=document.getElementById('wizardEnter');function dismiss(){welcome.classList.add('dismiss');setTimeout(()=>welcome.remove(),700)}enter.addEventListener('click',dismiss);setTimeout(dismiss,9000);})();
+</script>
+
+</body></html>
