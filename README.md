@@ -24,3 +24,7 @@ Open `index.html` in a modern browser. For service-worker/PWA testing, serve the
 
 ## Important next step
 This starter saves data in the current browser only. Supabase authentication and cloud database sync are not connected yet. The Wizard Council is also a local demo, not a shared community. Before public launch, add authentication, database policies, moderation/reporting, privacy terms, accessibility testing, and proper app icons. The sound toggle currently creates a simple soft tone; it does not stream music.
+
+
+## Personal password gate (single device)
+On first open, create a password of at least 6 characters and confirm it. Later visits ask for that password. Use the Lock button in the app to lock it manually. The password is not stored; a salted SHA-256 hash is stored in this browser. This is a casual privacy gate, not strong security: someone with access to browser developer tools or the device profile may bypass it. The password is device/browser-specific and has no recovery. Clearing this site's browser storage can remove the password and saved progress. Progress remains local to this browser and does not sync to another device.

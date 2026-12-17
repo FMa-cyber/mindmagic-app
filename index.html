@@ -8,9 +8,39 @@
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
 :root{--bg:#0d0b22;--panel:rgba(30,25,66,.82);--panel2:rgba(45,35,91,.72);--line:rgba(193,169,255,.2);--text:#f6f1ff;--muted:#b9afd5;--gold:#f5d58b;--purple:#a77aff;--cyan:#75dcf5;--pink:#ef9ce9;--good:#9ce8c1}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#30215d 0,transparent 38%),radial-gradient(ellipse at 85% 20%,#162d5a 0,transparent 35%),linear-gradient(160deg,#100d2b,#08091c 75%);color:var(--text);font-family:'DM Sans',sans-serif;min-height:100vh;overflow-x:hidden}body:before{content:'✦   ·     ✧       ·   ✦       ·       ✧    ·       ✦';position:fixed;inset:0;pointer-events:none;color:#d8c5ff;opacity:.17;letter-spacing:2rem;line-height:5rem;font-size:14px;white-space:normal;z-index:-1}.shell{max-width:1180px;margin:auto;padding:24px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px}.brand{font-family:Cinzel,serif;font-size:clamp(24px,4vw,36px);font-weight:700;color:var(--gold);text-shadow:0 0 22px #b78aff66}.brand small{display:block;font:11px 'DM Sans';letter-spacing:3px;color:var(--muted);margin-top:4px}.top-actions{display:flex;gap:9px}.pill,.btn{border:1px solid var(--line);background:#ffffff0b;color:var(--text);border-radius:999px;padding:10px 15px;cursor:pointer;font:600 13px 'DM Sans';transition:.2s}.pill:hover,.btn:hover{border-color:var(--purple);box-shadow:0 0 18px #a77aff44;transform:translateY(-1px)}.hero{display:grid;grid-template-columns:1.4fr .8fr;gap:18px;margin-bottom:18px}.card{background:linear-gradient(145deg,var(--panel),rgba(18,16,48,.9));border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 18px 50px #0003;backdrop-filter:blur(12px)}.eyebrow{color:var(--cyan);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase}.welcome h1{font:600 clamp(25px,4vw,38px) Cinzel,serif;margin:9px 0}.welcome p{color:var(--muted);margin:0 0 18px;line-height:1.6}.affirmation{background:linear-gradient(110deg,#3d2d70aa,#242b62aa);border:1px solid #c6a8ff44;border-radius:17px;padding:17px}.affirmation blockquote{font:500 19px Cinzel,serif;line-height:1.5;margin:10px 0;color:#fff0c8}.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.small{font-size:12px;color:var(--muted)}.gold{color:var(--gold)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:15px}.stat{padding:12px;border-radius:14px;background:#ffffff09;text-align:center}.stat strong{display:block;font:600 23px Cinzel;color:var(--gold)}.stat span{font-size:11px;color:var(--muted)}.level{text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center}.orb{width:118px;height:118px;border-radius:50%;display:grid;place-items:center;font-size:48px;background:radial-gradient(circle at 35% 30%,#fff8d5,#c78aff 22%,#633ab5 55%,#17275c 75%);box-shadow:0 0 25px #ad7cff99, inset 0 0 22px #fff8;margin:9px 0 14px;animation:float 4s ease-in-out infinite}@keyframes float{50%{transform:translateY(-7px)}}.bar{height:9px;background:#ffffff16;border-radius:20px;overflow:hidden;width:100%;margin:10px 0}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--purple),var(--cyan),var(--gold));border-radius:20px;transition:width .4s}.nav{display:flex;gap:8px;overflow:auto;padding:5px 0 17px}.nav button{white-space:nowrap}.nav button.active{background:linear-gradient(100deg,#8655d9,#4b65bc);border-color:#d4b7ff;box-shadow:0 0 20px #9c6cff55}.view{display:none}.view.active{display:block}.section-head{display:flex;align-items:end;justify-content:space-between;gap:10px;margin:4px 0 15px}.section-head h2{font:600 24px Cinzel;margin:0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.tile{background:#ffffff08;border:1px solid var(--line);border-radius:17px;padding:17px}.tile h3{font:600 17px Cinzel;margin:7px 0}.tile p{color:var(--muted);font-size:13px;line-height:1.55}.icon{font-size:25px}.quest{display:flex;gap:13px;align-items:flex-start}.quest input{accent-color:#a77aff;width:18px;height:18px;margin-top:4px}.quest.done{opacity:.6}.quest.done h3{text-decoration:line-through}.btn.primary{background:linear-gradient(100deg,#8857db,#5368c2);border-color:#c5a5ff}.btn.goldbtn{color:#251a3d;background:linear-gradient(100deg,#f6d995,#d9a7f2);border:0}.breath-wrap{text-align:center;padding:20px}.breath-orb{width:190px;height:190px;border-radius:50%;margin:18px auto;display:grid;place-items:center;background:radial-gradient(circle,#bdefff,#8d7bff 45%,#39246e 72%);box-shadow:0 0 45px #9e80ff99;transition:transform 4s ease-in-out}.breath-orb.inhale{transform:scale(1.18)}.breath-orb.exhale{transform:scale(.82)}.breath-orb span{font:600 18px Cinzel}.input{width:100%;background:#100e2b;color:var(--text);border:1px solid var(--line);border-radius:12px;padding:12px;font:14px 'DM Sans';margin:7px 0 12px}.badge-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.badge-item{text-align:center;padding:15px 8px;border-radius:15px;background:#ffffff08;border:1px solid var(--line)}.badge-item b{display:block;font-size:27px}.badge-item span{font-size:11px;color:var(--muted)}.badge-item.locked{filter:grayscale(1);opacity:.4}.feed-post{padding:14px 0;border-bottom:1px solid var(--line)}.feed-post:last-child{border:0}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;background:#33245f;border:1px solid #c7a8ff66;padding:12px 18px;border-radius:30px;transition:.25s;pointer-events:none;z-index:5}.toast.show{opacity:1;transform:translate(-50%,0)}footer{text-align:center;color:#8f85b0;font-size:11px;padding:28px 0 8px}.hidden{display:none!important}
 @media(max-width:760px){.shell{padding:15px}.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.top{align-items:flex-start}.stats{gap:6px}.card{padding:17px}.badge-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* Personal device password gate */
+body.mm-locked > main, body.mm-locked > .toast, body.mm-locked > #wizardWelcome { visibility:hidden; }
+#mmGate{position:fixed;inset:0;z-index:20000;display:flex;align-items:center;justify-content:center;padding:20px;background:radial-gradient(circle at 50% 25%,#39215f,#100d2b 62%,#08091c);color:#f6f1ff;font-family:'DM Sans',sans-serif}
+#mmGate .gate-card{width:min(440px,100%);padding:30px 25px;border:1px solid #c6a8ff55;border-radius:25px;background:linear-gradient(145deg,#261b50f5,#11152ff5);box-shadow:0 20px 70px #0008;text-align:center}
+#mmGate .gate-mark{font-size:46px;filter:drop-shadow(0 0 16px #c69aff)}
+#mmGate h1{font:600 30px Cinzel,serif;color:#ffe5a8;margin:10px 0}
+#mmGate p{color:#c9bfdf;line-height:1.55;font-size:14px}
+#mmGate input{width:100%;padding:14px;margin:7px 0;border-radius:12px;border:1px solid #a88bd866;background:#100e2b;color:#fff;font:15px 'DM Sans';outline:none}
+#mmGate input:focus{border-color:#c9a6ff;box-shadow:0 0 0 3px #a77aff22}
+#mmGate button{margin-top:12px;width:100%;padding:14px;border:0;border-radius:999px;background:linear-gradient(100deg,#a65aff,#5869d9);color:white;font-weight:700;font-size:14px;cursor:pointer}
+#mmGate .gate-error{min-height:20px;color:#ffb6c8;font-size:12px;margin-top:9px}
+#mmGate .gate-note{font-size:11px;color:#988db7;margin-top:15px}
+@media(prefers-reduced-motion:reduce){#mmGate *{scroll-behavior:auto}}
 </style></head>
-<body><main class="shell">
-<header class="top"><div class="brand">✧ MindMagic <small>GROW · FOCUS · CREATE · THRIVE</small></div><div class="top-actions"><button class="pill" id="soundBtn" title="Toggle gentle sound">♫ Sound: Off</button><button class="pill" id="profileQuick">☾ <span id="nameTop">Dreamer</span></button></div></header>
+<body class="mm-locked">
+<div id="mmGate" role="dialog" aria-modal="true" aria-labelledby="mmGateTitle">
+ <div class="gate-card">
+  <div class="gate-mark">🔮</div>
+  <div class="eyebrow">✧ A private little universe ✧</div>
+  <h1 id="mmGateTitle">MindMagic</h1>
+  <p id="mmGateIntro">Create a personal password to enter your magical world.</p>
+  <form id="mmGateForm">
+   <input id="mmPassword" type="password" autocomplete="new-password" minlength="6" placeholder="Create a password (at least 6 characters)" required>
+   <input id="mmConfirm" type="password" autocomplete="new-password" placeholder="Confirm your password" required>
+   <button id="mmGateSubmit" type="submit">Create my private entrance ✨</button>
+  </form>
+  <div class="gate-error" id="mmGateError" role="status" aria-live="polite"></div>
+  <div class="gate-note">This password gate is for privacy on this device. It is not high-security encryption. Your progress stays in this browser.</div>
+ </div>
+</div>
+<main class="shell">
+<header class="top"><div class="brand">✧ MindMagic <small>GROW · FOCUS · CREATE · THRIVE</small></div><div class="top-actions"><button class="pill" id="lockBtn" title="Lock MindMagic">🔒 Lock</button><button class="pill" id="soundBtn" title="Toggle gentle sound">♫ Sound: Off</button><button class="pill" id="profileQuick">☾ <span id="nameTop">Dreamer</span></button></div></header>
 <section class="hero"><div class="card welcome"><div class="eyebrow">✦ Your magical journey begins here</div><h1>Welcome, <span id="helloName">Dreamer</span> ✨</h1><p>A little progress each day creates extraordinary change. Choose one small quest and let your growth unfold.</p><div class="affirmation"><div class="row"><span class="eyebrow">✧ Today's affirmation</span><span class="small" id="affirmCount">Daily spark</span></div><blockquote id="affirmText">I am becoming more confident, focused and creative with every step.</blockquote><div class="row"><span class="small">Read it. Believe it. Carry it with you.</span><button class="btn" id="newAffirm">↻ Another</button></div></div><div class="stats"><div class="stat"><strong id="streak">0</strong><span>Day streak</span></div><div class="stat"><strong id="xp">0</strong><span>Magic XP</span></div><div class="stat"><strong id="doneCount">0</strong><span>Quests done</span></div></div></div>
 <div class="card level"><div class="eyebrow">✧ Your inner magic</div><div class="orb">🔮</div><div class="gold" style="font:600 22px Cinzel" id="levelName">Apprentice</div><div class="small" id="levelXp">Level 1 · 0 / 100 XP</div><div class="bar"><i id="xpBar"></i></div><div class="small">Every little action adds to your magic.</div></div></section>
 <nav class="nav" aria-label="Main navigation"><button class="pill active" data-view="home">⌂ Home</button><button class="pill" data-view="quests">⚔ Quests</button><button class="pill" data-view="mindfulness">☾ Mindfulness</button><button class="pill" data-view="creativity">✎ Creativity</button><button class="pill" data-view="spellbook">✧ Spellbook</button><button class="pill" data-view="council">♙ Wizard Council</button><button class="pill" data-view="profile">☻ Profile</button></nav>
@@ -23,6 +53,58 @@
 <section class="view" id="profile"><div class="section-head"><h2>Your magical identity</h2><span class="small">Make this realm your own</span></div><div class="card"><label class="small" for="userName">Your display name</label><input class="input" id="userName" maxlength="24" placeholder="Dreamer"><label class="small" for="avatar">Choose your avatar</label><select class="input" id="avatar"><option>🧙‍♀️ Wizard</option><option>🧚 Fairy</option><option>🦉 Wise owl</option><option>🐉 Dragon</option><option>🦊 Mystic fox</option><option>🌙 Moon spirit</option></select><label class="small" for="goal">Your growth intention</label><select class="input" id="goal"><option>Build confidence</option><option>Improve concentration</option><option>Grow creativity</option><option>Feel calmer</option><option>Build positive habits</option></select><button class="btn primary" id="saveProfile">Save my identity</button></div><div class="tile" style="margin-top:15px"><h3>About your data</h3><p>Your progress is saved in this browser on this device. It is not yet synced across devices or linked to an online account. Avoid entering sensitive personal information.</p><button class="btn" id="exportData">Export my progress</button> <button class="btn" id="resetData">Reset app data</button></div></section>
 <footer>MindMagic ✧ A little magic. A lot of growth. <br>Mindfulness and self-development companion · Not a substitute for professional mental-health care.</footer></main><div class="toast" id="toast"></div>
 <script>
+
+// MindMagic single-device password gate. Only a salted SHA-256 hash is stored; the password itself is never saved.
+(()=>{
+ const AUTH_KEY='mindmagic-device-lock-v1';
+ const gate=document.getElementById('mmGate');
+ const form=document.getElementById('mmGateForm');
+ const pass=document.getElementById('mmPassword');
+ const confirmPass=document.getElementById('mmConfirm');
+ const intro=document.getElementById('mmGateIntro');
+ const submit=document.getElementById('mmGateSubmit');
+ const error=document.getElementById('mmGateError');
+ const lockBtn=document.getElementById('lockBtn');
+ let record=null;
+ try{record=JSON.parse(localStorage.getItem(AUTH_KEY)||'null')}catch{}
+ const encoder=new TextEncoder();
+ const toHex=b=>Array.from(new Uint8Array(b)).map(x=>x.toString(16).padStart(2,'0')).join('');
+ async function digest(value){if(!crypto.subtle)throw new Error('Secure password hashing needs the app to be opened over HTTPS.');return toHex(await crypto.subtle.digest('SHA-256',encoder.encode(value)))}
+ function showGate(setup){
+  document.body.classList.add('mm-locked');
+  gate.style.display='flex';
+  confirmPass.style.display=setup?'block':'none';
+  confirmPass.required=setup;
+  pass.value='';confirmPass.value='';error.textContent='';
+  pass.autocomplete=setup?'new-password':'current-password';
+  pass.placeholder=setup?'Create a password (at least 6 characters)':'Enter your password';
+  intro.textContent=setup?'Create a personal password to enter your magical world.':'Your magical world is waiting. Enter your password.';
+  submit.textContent=setup?'Create my private entrance ✨':'Unlock my magical world ✨';
+  document.getElementById('mmGateTitle').textContent=setup?'Your magic, your key':'Welcome back, Dreamer';
+  setTimeout(()=>pass.focus(),80);
+ }
+ async function unlock(){gate.style.display='none';document.body.classList.remove('mm-locked')}
+ form.addEventListener('submit',async e=>{
+  e.preventDefault();error.textContent='';
+  const value=pass.value;
+  if(value.length<6){error.textContent='Please use at least 6 characters.';return}
+  try{
+   if(!record){
+    if(value!==confirmPass.value){error.textContent='Those passwords do not match. Try again.';return}
+    const salt=toHex(crypto.getRandomValues(new Uint8Array(16)));
+    const hash=await digest(salt+value);
+    record={salt,hash,createdAt:new Date().toISOString()};
+    localStorage.setItem(AUTH_KEY,JSON.stringify(record));
+   }else{
+    if(await digest(record.salt+value)!==record.hash){error.textContent='That password is not correct. Please try again.';pass.value='';pass.focus();return}
+   }
+   await unlock();
+  }catch(err){error.textContent=err.message||'Could not verify the password in this browser.'}
+ });
+ if(lockBtn)lockBtn.addEventListener('click',()=>showGate(false));
+ if(record)showGate(false);else showGate(true);
+})();
+
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const today=()=>new Date().toISOString().slice(0,10);
 const affirmations=["I am becoming more confident, focused and creative with every step.","I can begin again, gently and without judgment.","My ideas are valuable, and curiosity leads me forward.","I give my attention to what matters most today.","Small steps create meaningful change.","I deserve patience while I learn and grow.","I can meet today's challenges with courage and calm."];
