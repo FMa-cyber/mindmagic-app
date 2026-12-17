@@ -109,7 +109,7 @@ body.mm-locked > main, body.mm-locked > .toast, body.mm-locked > #wizardWelcome 
   document.getElementById('mmGateTitle').textContent=setup?'Your magic, your key':'Welcome back, Dreamer';
   setTimeout(()=>pass.focus(),80);
  }
- async function unlock(){gate.style.display='none';document.body.classList.remove('mm-locked')}
+ async function unlock(){gate.style.display='none';document.body.classList.remove('mm-locked');if(window.showWizardWelcome)window.showWizardWelcome()}
  form.addEventListener('submit',async e=>{
   e.preventDefault();error.textContent='';
   const value=pass.value;
@@ -188,7 +188,7 @@ renderStats();renderQuests();renderBadges();if('serviceWorker'in navigator)windo
 </script>
 <style>
 /* Fioraa's magical welcome */
-#wizardWelcome{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px;background:radial-gradient(circle at 50% 35%,#43246ddd,#09071af7 75%);overflow:hidden;animation:welcomeFade .7s ease both}
+#wizardWelcome{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:20px;background:radial-gradient(circle at 50% 35%,#43246ddd,#09071af7 75%);overflow:hidden;animation:welcomeFade .7s ease both}
 #wizardWelcome.dismiss{animation:welcomeOut .65s ease forwards;pointer-events:none}
 .welcome-magic{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle,#f9d9ff 1px,transparent 2px);background-size:75px 80px;opacity:.35;animation:starDrift 9s linear infinite}
 .welcome-panel{position:relative;max-width:900px;width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,.9fr);align-items:center;gap:20px;text-align:center;border:1px solid #e7baff55;border-radius:28px;padding:24px;background:linear-gradient(135deg,#26154cdd,#111638e8);box-shadow:0 0 60px #a45cff55;animation:panelRise 1s cubic-bezier(.2,.8,.2,1) both}
@@ -208,7 +208,7 @@ renderStats();renderQuests();renderBadges();if('serviceWorker'in navigator)windo
  <div class="welcome-copy"><div class="eyebrow">✧ A little magic just for you ✧</div><h1>Fioraa, you're a special one!</h1><p>May your magic shine, your dreams grow, and your heart always remember how wonderful you are. ✨</p><button id="wizardEnter">Enter my magical world ✨</button></div></div>
 </div>
 <script>
-(()=>{const welcome=document.getElementById('wizardWelcome');const enter=document.getElementById('wizardEnter');function dismiss(){welcome.classList.add('dismiss');setTimeout(()=>welcome.remove(),700)}enter.addEventListener('click',dismiss);setTimeout(dismiss,9000);})();
+(()=>{const welcome=document.getElementById('wizardWelcome');const enter=document.getElementById('wizardEnter');function dismiss(){welcome.classList.add('dismiss');setTimeout(()=>welcome.remove(),700)}enter.addEventListener('click',dismiss);window.showWizardWelcome=()=>{welcome.style.display='flex';welcome.classList.remove('dismiss');setTimeout(dismiss,9000)};})();
 </script>
 
 </body></html>
